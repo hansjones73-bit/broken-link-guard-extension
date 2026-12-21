@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Broken Link Guard</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img class="icon-shield" src="icons/icon48.png" alt="Broken Link Guard" width="26" height="26">
+  <h1>Broken Link Guard</h1>
+</header>
+<div id="main">
+  <button id="check-btn">Check links on this page</button>
+  <div id="status"></div>
+  <div id="summary-bar" hidden></div>
+  <div id="broken-list" hidden></div>
+  <div id="action-bar" hidden>
+    <button class="small-btn" id="highlight-btn">Highlight on page</button>
+    <button class="small-btn" id="clear-btn">Clear highlights</button>
+    <button class="small-btn" id="export-btn">Export CSV</button>
+  </div>
+  <p id="tessara-cta" class="tessara-cta" hidden></p>
+  <p id="tessara-review" class="tessara-review" hidden></p>
+</div>
+<footer>
+  <div class="footer-row">
+    <a class="cta-link" id="funnel-link" href="#" target="_blank" rel="noopener noreferrer">Weekly site monitoring &rarr;</a>
+    <span><a href="https://tessarallc.com/" target="_blank" rel="noopener noreferrer">by Tessara</a></span>
+  </div>
+  <div class="footer-row footer-legal">
+    <nav class="footer-links" aria-label="Legal and support">
+      <a href="https://brokenlinkguard.com/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
+      <a href="https://brokenlinkguard.com/terms.html" target="_blank" rel="noopener noreferrer">Terms</a>
+      <a href="https://brokenlinkguard.com/support/" target="_blank" rel="noopener noreferrer">Support</a>
+      <a class="footer-email" href="mailto:support@brokenlinkguard.com">support@brokenlinkguard.com</a>
+    </nav>
+    <span class="footer-version">v1.0.3</span>
+  </div>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>
