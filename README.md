@@ -8,7 +8,7 @@ A free Chrome extension that checks the links on the page you are viewing and hi
 
 ## Version
 
-This repository contains extension version 1.0.3.
+This repository contains extension version 1.0.4.
 
 ## Install
 

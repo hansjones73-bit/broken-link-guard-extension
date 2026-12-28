@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Broken Link Guard — Page Link Checker",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Check every link on the page you're viewing — instantly. Spot broken URLs with one click. No data collected. Free, by Tessara.",
   "permissions": [
     "activeTab",

@@ -1,4 +1,4 @@
-/* Broken Link Guard — popup.js (MV3, zero innerHTML, honest CORS) v1.0.3 */
+/* Broken Link Guard — popup.js (MV3, zero innerHTML, honest CORS) v1.0.4 */
 "use strict";
 
 const MAX_LINKS = 200;
@@ -451,7 +451,7 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 });
 
-/* Conversion standard config (BLG 1.0.3). Helios approved default: NO domain prefill,
+/* Conversion standard config (BLG 1.0.4). Helios approved default: NO domain prefill,
  * because the published BLG extension privacy statement says no page URL or origin is included.
  * The prefilled variant stays behind this single constant, default OFF. */
 var BLG_CTA_PREFILL_DOMAIN = false;
@@ -467,14 +467,14 @@ function tessaraCtaHref(scannedUrl) {
   return "https://brokenlinkguard.com/?ref=chrome-ext#pricing";
 }
 
-/* ---- Tessara Extension Distribution & Conversion Standard (Items 2 and 3), BLG 1.0.3 ----
+/* ---- Tessara Extension Distribution & Conversion Standard (Items 2 and 3), BLG 1.0.4 ----
  * Item 2: one subtle monitoring CTA line under the results, shown only after a successful scan.
  * Item 3: polite store-review prompt on/after successful scan #3 (chrome.storage.local counters).
  * Pure DOM (createElement / textContent), no innerHTML, no inline styles, no inline handlers.
  * Storage errors never block or change the scan result.
  */
 var TESSARA_CONV = {
-  CTA_TEXT: "Want this checked automatically every day with email alerts? ",
+  CTA_TEXT: "Need scheduled monitoring with email alerts? ",
   CTA_LINK_TEXT: "Monitor this site \u2192",
   REVIEW_TEXT: "Enjoying this? Leave a quick review",
   REVIEW_DISMISS_LABEL: "Dismiss review prompt",
